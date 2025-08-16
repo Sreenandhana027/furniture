@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wood-wonders</title>
+    <!-- bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    <!-- fontawnsam -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- favicon -->
+     <link rel="icon" type="image/png" href="./icon.png">
+
+    <!-- google fonts -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        font-family: "Libertinus Serif", serif;
+    }
+</style>
+    
+
+</head>
+<body>
+    <!-- header -->
+     <nav class="navbar navbar-light  bg-dark p-3 fixed-top">
+  <div class="container">
+    <a class="navbar-brand text-light" href="#">
+        <i class="fa-regular fa-couch fa-flip"></i>
+        Wood-wonders
+    </a>
+  </div>
+</nav>
+
+
+    <!-- banner -->
+     <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img  height ="600px"src="./banner5.jpeg " class="d-block w-100">
+    </div>
+    <div class="carousel-item">
+      <img height ="600px" src="data:image/jpeg;base64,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" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img height ="600px" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4z0RVK55R3KtshydzDOs2h9xl9vEocXIehqHCTMqiBrRmRORj3TnI4w8&s" class="d-block w-100" alt="...">
+    </div>
+  </div>
+</div>
+
+
+    <!-- content -->
+     <div class="row m-4 p-4">
+        <div class="col-3">
+            <div class="card shadow" style="width: 20rem;">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHvcotVt76eCI2p1W4ZV62bEEu4ZMXGJNKIk7IllS7oJDDkghzrJnIVso&s" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">dinning tables</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+    <a href="#" class="btn btn-primary">Add to card</a>
+  </div>
+</div>
+        </div>
+        <div class="col-3 ">
+               <div class="col-3">
+            <div class="card shadow" style="width: 20rem;">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHvcotVt76eCI2p1W4ZV62bEEu4ZMXGJNKIk7IllS7oJDDkghzrJnIVso&s" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">dinning tables</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+    <a href="#" class="btn btn-primary">Add to card</a>
+  </div>
+</div>
+        </div>
+        </div>
+        <div class="col-3 ">
+               <div class="col-3">
+            <div class="card shadow" style="width: 20rem;">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHvcotVt76eCI2p1W4ZV62bEEu4ZMXGJNKIk7IllS7oJDDkghzrJnIVso&s" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">dinning tables</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+    <a href="#" class="btn btn-primary">Add to card</a>
+  </div>
+</div>
+        </div>
+         
+        </div>
+        <div class="col-3">
+              <div class="col-3">
+            <div class="card shadow" style="width: 20rem;">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHvcotVt76eCI2p1W4ZV62bEEu4ZMXGJNKIk7IllS7oJDDkghzrJnIVso&s" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">dinning tables</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+    <a href="#" class="btn btn-primary">Add to card</a>
+  </div>
+</div>
+        </div>
+        </div>
+        </div>
+     </div>
+
+
+    <!-- footer -->
+     <footer class="bg-body-tertiary text-center">
+  <!-- Grid container -->
+  <div class="container p-4 pb-0">
+    <!-- Section: Social media -->
+    <section class="mb-4">
+      <!-- Facebook -->
+      <a
+      data-mdb-ripple-init
+        class="btn text-white btn-floating m-1"
+        style="background-color: #3b5998;"
+        href="#!"
+        role="button"
+        ><i class="fab fa-facebook-f"></i
+      ></a>
+
+      <!-- Twitter -->
+      <a
+        data-mdb-ripple-init
+        class="btn text-white btn-floating m-1"
+        style="background-color: #55acee;"
+        href="#!"
+        role="button"
+        ><i class="fab fa-twitter"></i
+      ></a>
+
+      <!-- Google -->
+      <a
+        data-mdb-ripple-init
+        class="btn text-white btn-floating m-1"
+        style="background-color: #dd4b39;"
+        href="#!"
+        role="button"
+        ><i class="fab fa-google"></i
+      ></a>
+
+      <!-- Instagram -->
+      <a
+        data-mdb-ripple-init
+        class="btn text-white btn-floating m-1"
+        style="background-color: #ac2bac;"
+        href="#!"
+        role="button"
+        ><i class="fab fa-instagram"></i
+      ></a>
+
+      <!-- Linkedin -->
+      <a
+        data-mdb-ripple-init
+        class="btn text-white btn-floating m-1"
+        style="background-color: #0082ca;"
+        href="#!"
+        role="button"
+        ><i class="fab fa-linkedin-in"></i
+      ></a>
+      <!-- Github -->
+      <a
+        data-mdb-ripple-init
+        class="btn text-white btn-floating m-1"
+        style="background-color: #333333;"
+        href="#!"
+        role="button"
+        ><i class="fab fa-github"></i
+      ></a>
+    </section>
+    <!-- Section: Social media -->
+  </div>
+  <!-- Grid container -->
+
+  <!-- Copyright -->
+  <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.05);">
+    © 2020 Copyright:
+    <a class="text-body" href="https://mdbootstrap.com/">MDBootstrap.com</a>
+  </div>
+  <!-- Copyright -->
+</footer>
+
+
+
+</body>
+</html>
